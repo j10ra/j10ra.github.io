@@ -11,7 +11,7 @@
     "test": "tsx --test test/*.test.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "@qube-code/extension-sdk": "file:/Volumes/Drive/__x/qube-code/packages/extension-sdk",
     "lucide-react": "^1.17.0",
     "zod": "^3.25.76"
