@@ -92,7 +92,7 @@ export function mailarrMcpServer(ctx: () => ExtensionContext): McpServer {
         verbatim_terms: z.string().optional(),
         blocked_topics: z.array(z.string()).optional(),
         required_disclosure: z.string().nullable().optional(),
-        keywords: z.record(z.number()).nullable().optional(),
+        keywords: z.record(z.string(), z.number()).nullable().optional(),
         score_floor: z.number().int().nullable().optional(),
       }).strict(),
     },
